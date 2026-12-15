@@ -87,6 +87,10 @@
 <td align="center">
 <img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/llamaindex-color.png" width="42"/><br>LlamaIndex
 </td>
+  <td align="center">
+  <img src="https://raw.githubusercontent.com/GNS3/gns3-gui/master/resources/images/gns3_icon_256x256.png" width="42" alt="GNS3"/><br>
+  GNS3
+</td>
 </tr>
 
 <tr>
